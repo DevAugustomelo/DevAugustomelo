@@ -4,7 +4,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas com mais de 10 anos de e
 
 Atualmente, estou na reta final da minha graduação e focando intensamente na stack de **Desenvolvimento Full Stack** integrada a práticas de **DevOps e Cloud Computing**.
 
-💡 *Após um breve período de dedicação exclusiva à minha maior conquista pessoal — a chegada do meu primeiro filho —, estou reorganizando minha rotina e retornando com foco total aos códigos, laboratórios e contribuições diariamente.*
+<!-- 💡 *Após um breve período de dedicação exclusiva à minha maior conquista pessoal — a chegada do meu primeiro filho —, estou reorganizando minha rotina e retornando com foco total aos códigos, laboratórios e contribuições diariamente.*-->
 
 ---
 
@@ -12,14 +12,14 @@ Atualmente, estou na reta final da minha graduação e focando intensamente na s
 
 <!--* **Front-End & Back-End:** HTML5, CSS3, JavaScript, Node.js e APIs REST.-->
 * **DevOps & Infraestrutura:** Estudante do Programa de DevOps (FAP/Aponti), com foco em Linux, Containers (Docker) e automação.
-* **Cloud Computing:** Atualmente em preparação para a certificação **AWS Certified Cloud Practitioner**.
+
 
 ---
 
 ## 🎯 Objetivos de Carreira
 
 * Conquistar meu espaço e consolidar minha carreira atuando como Desenvolvedor.
-* Conquistar a certificação oficial da AWS.
+* Conquistar a certificação oficial da AWS.✅
 * Concluir minha primeira graduação em TI.
 
 ---
@@ -66,7 +66,7 @@ Sinta-se à vontade para entrar em contato para conversar sobre tecnologia, opor
   </a>
 </div>
 -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=LinkedIn&logoColor=white)](https://linkedin.com/in/augusto-melo-/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/jose-augusto-melo)
 
 ## 💻Projetos Mais Relevantes:
 
