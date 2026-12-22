@@ -67,7 +67,7 @@ Sinta-se à vontade para entrar em contato para conversar sobre tecnologia, opor
 </div>
 -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/jose-augusto-melo)
-
+<!--
 ## 💻Projetos Mais Relevantes:
 
 [Portfólio](https://devaugustomelo.github.io/Portfolio/) - Modelo Site Pessoal. Criado para aprendizado de Desenvolvimento Web. Habilidades empregadas: (HTML, CSS, JAVASCRIPT, BOOTSTRAP) 
